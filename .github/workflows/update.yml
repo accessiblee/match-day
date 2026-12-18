@@ -22,7 +22,7 @@ jobs:
       - name: Fetch matches and generate predictions
         env:
           APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python scripts/update.py
 
       - name: Save updated matches

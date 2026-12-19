@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-19T12:06:27.996995+00:00",
+  "updated_at": "2026-12-19T17:04:46.100143+00:00",
   "matches": [
     {
       "id": "hockey_430787",
@@ -11,8 +11,8 @@
       "home": "Avangard Omsk",
       "away": "Tractor Chelyabinsk",
       "status": {
-        "long": "Second Period",
-        "short": "P2"
+        "long": "After Penalties",
+        "short": "AP"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -31,8 +31,8 @@
       "home": "Salavat Ufa",
       "away": "Vladivostok",
       "status": {
-        "long": "First Period",
-        "short": "P1"
+        "long": "After Over Time",
+        "short": "AOT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -51,8 +51,8 @@
       "home": "Barys Astana",
       "away": "Khabarovsk",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Finished",
+        "short": "FT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -71,8 +71,8 @@
       "home": "Nizhny Novgorod",
       "away": "Lokomotiv Yaroslavl",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Finished",
+        "short": "FT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -91,8 +91,8 @@
       "home": "Shanghai",
       "away": "Spartak Moscow",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Finished",
+        "short": "FT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -111,8 +111,8 @@
       "home": "Dinamo Minsk",
       "away": "CSKA Moscow",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Finished",
+        "short": "FT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",

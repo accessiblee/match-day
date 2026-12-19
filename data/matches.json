@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-19T05:12:06.334306+00:00",
+  "updated_at": "2026-12-19T12:06:27.996995+00:00",
   "matches": [
     {
       "id": "hockey_430787",
@@ -11,8 +11,8 @@
       "home": "Avangard Omsk",
       "away": "Tractor Chelyabinsk",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Second Period",
+        "short": "P2"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -31,8 +31,8 @@
       "home": "Salavat Ufa",
       "away": "Vladivostok",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "First Period",
+        "short": "P1"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",

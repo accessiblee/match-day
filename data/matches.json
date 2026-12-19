@@ -1,7 +1,127 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-18T22:00:09.503905+00:00",
+  "updated_at": "2026-12-19T05:12:06.334306+00:00",
   "matches": [
+    {
+      "id": "hockey_430787",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-19T11:00:00+00:00",
+      "home": "Avangard Omsk",
+      "away": "Tractor Chelyabinsk",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Avangard Omsk vs Tractor Chelyabinsk), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430791",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-19T11:30:00+00:00",
+      "home": "Salavat Ufa",
+      "away": "Vladivostok",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Salavat Ufa vs Vladivostok), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430788",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-19T12:00:00+00:00",
+      "home": "Barys Astana",
+      "away": "Khabarovsk",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Barys Astana vs Khabarovsk), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430790",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-19T14:00:00+00:00",
+      "home": "Nizhny Novgorod",
+      "away": "Lokomotiv Yaroslavl",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Nizhny Novgorod vs Lokomotiv Yaroslavl), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430792",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-19T14:00:00+00:00",
+      "home": "Shanghai",
+      "away": "Spartak Moscow",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Shanghai vs Spartak Moscow), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430789",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-19T14:10:00+00:00",
+      "home": "Dinamo Minsk",
+      "away": "CSKA Moscow",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Dinamo Minsk vs CSKA Moscow), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
     {
       "id": "hockey_430786",
       "sport": "hockey",
@@ -14,8 +134,12 @@
         "long": "Finished",
         "short": "FT"
       },
-      "prediction": null,
-      "prediction_status": "pending",
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Lada vs Cherepovets), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
       "source": "API-Hockey"
     },
     {
@@ -30,8 +154,12 @@
         "long": "After Over Time",
         "short": "AOT"
       },
-      "prediction": null,
-      "prediction_status": "pending",
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Во входе есть только команды (Bars Kazan vs Niznekamsk), лига KHL и дата матча. Отсутствуют данные о форме, травмах, составах, статистике, коэффициентах и личных встречах — осторожный прогноз сделать невозможно.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
       "source": "API-Hockey"
     }
   ],

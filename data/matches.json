@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-20T04:59:39.315127+00:00",
+  "updated_at": "2026-12-20T12:15:41.336682+00:00",
   "matches": [
     {
       "id": "hockey_430794",
@@ -11,8 +11,8 @@
       "home": "Lada",
       "away": "Niznekamsk",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Second Period",
+        "short": "P2"
       },
       "prediction": {
         "pick": "Insufficient data for betting",
@@ -31,8 +31,8 @@
       "home": "Magnitogorsk",
       "away": "Yekaterinburg",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Break Time",
+        "short": "BT"
       },
       "prediction": {
         "pick": "Insufficient data for betting",

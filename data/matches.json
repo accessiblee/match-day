@@ -1,7 +1,67 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-19T21:17:42.163194+00:00",
+  "updated_at": "2026-12-20T04:59:39.315127+00:00",
   "matches": [
+    {
+      "id": "hockey_430794",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-20T11:00:00+00:00",
+      "home": "Lada",
+      "away": "Niznekamsk",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Insufficient data for betting",
+        "reason": "Insufficient input data: no team form, injuries, lineups, statistics, odds, or head-to-head records provided.",
+        "confidence": "Low"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430795",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-20T11:30:00+00:00",
+      "home": "Magnitogorsk",
+      "away": "Yekaterinburg",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Insufficient data for betting",
+        "reason": "Insufficient input data: no team form, injuries, lineups, statistics, odds, or head-to-head records provided.",
+        "confidence": "Low"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430793",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-20T14:00:00+00:00",
+      "home": "Cherepovets",
+      "away": "SKA St. Petersburg",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Insufficient data for betting",
+        "reason": "Insufficient input data: no team form, injuries, lineups, statistics, odds, or head-to-head records provided.",
+        "confidence": "Low"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
     {
       "id": "hockey_430787",
       "sport": "hockey",

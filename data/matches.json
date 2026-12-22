@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-22T14:00:05.223511+00:00",
+  "updated_at": "2026-12-22T23:06:15.166947+00:00",
   "matches": [
     {
       "id": "hockey_430800",
@@ -11,8 +11,8 @@
       "home": "CSKA Moscow",
       "away": "Yekaterinburg",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Finished",
+        "short": "FT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -31,8 +31,8 @@
       "home": "Nizhny Novgorod",
       "away": "SKA St. Petersburg",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Finished",
+        "short": "FT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
@@ -51,8 +51,8 @@
       "home": "Spartak Moscow",
       "away": "Dynamo Moscow",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Finished",
+        "short": "FT"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",

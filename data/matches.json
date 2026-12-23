@@ -1,7 +1,127 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-22T23:06:15.166947+00:00",
+  "updated_at": "2026-12-23T05:59:55.688397+00:00",
   "matches": [
+    {
+      "id": "hockey_430807",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-23T12:30:00+00:00",
+      "home": "Novosibirsk",
+      "away": "Vladivostok",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Нет информации о текущей форме, составах и результатах команд",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430802",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-23T14:00:00+00:00",
+      "home": "Barys Astana",
+      "away": "Bars Kazan",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Нет информации о текущей форме, составах и результатах команд",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430805",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-23T14:00:00+00:00",
+      "home": "Magnitogorsk",
+      "away": "Tractor Chelyabinsk",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Нет информации о текущей форме, составах и результатах команд",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430803",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-23T16:00:00+00:00",
+      "home": "Cherepovets",
+      "away": "Avangard Omsk",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Нет информации о текущей форме, составах и результатах команд",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430804",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-23T16:10:00+00:00",
+      "home": "Dinamo Minsk",
+      "away": "Sochi",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Нет информации о текущей форме, составах и результатах команд",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430806",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-23T16:30:00+00:00",
+      "home": "Niznekamsk",
+      "away": "Salavat Ufa",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Нет информации о текущей форме, составах и результатах команд",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
     {
       "id": "hockey_430800",
       "sport": "hockey",

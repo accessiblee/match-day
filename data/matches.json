@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-23T05:59:55.688397+00:00",
+  "updated_at": "2026-12-23T13:48:25.563219+00:00",
   "matches": [
     {
       "id": "hockey_430807",
@@ -11,8 +11,8 @@
       "home": "Novosibirsk",
       "away": "Vladivostok",
       "status": {
-        "long": "Not Started",
-        "short": "NS"
+        "long": "Second Period",
+        "short": "P2"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",

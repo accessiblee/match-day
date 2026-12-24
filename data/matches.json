@@ -1,7 +1,67 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-23T22:56:03.194608+00:00",
+  "updated_at": "2026-12-24T06:03:49.674224+00:00",
   "matches": [
+    {
+      "id": "hockey_430808",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-24T15:00:00+00:00",
+      "home": "Lada",
+      "away": "Yekaterinburg",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Недостаточно данных для ставки",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430809",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-24T16:30:00+00:00",
+      "home": "Lokomotiv Yaroslavl",
+      "away": "CSKA Moscow",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Недостаточно данных для ставки",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430810",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-24T16:30:00+00:00",
+      "home": "Shanghai",
+      "away": "Dynamo Moscow",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "Недостаточно данных для ставки",
+        "confidence": "0.0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
     {
       "id": "hockey_430807",
       "sport": "hockey",

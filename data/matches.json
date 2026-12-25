@@ -1,7 +1,87 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-24T22:54:26.988172+00:00",
+  "updated_at": "2026-12-25T05:59:24.793582+00:00",
   "matches": [
+    {
+      "id": "hockey_430812",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-25T09:00:00+00:00",
+      "home": "Khabarovsk",
+      "away": "Vladivostok",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "В данных есть только команды, лига и дата матча. Нет информации о форме, составе, травмах, статистике или личных встречах, поэтому обоснованный прогноз невозможен.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430813",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-25T14:00:00+00:00",
+      "home": "Magnitogorsk",
+      "away": "Avangard Omsk",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "В данных есть только команды, лига и дата матча. Нет информации о форме, составе, травмах, статистике или личных встречах, поэтому обоснованный прогноз невозможен.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430811",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-25T14:30:00+00:00",
+      "home": "Barys Astana",
+      "away": "Tractor Chelyabinsk",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "В данных есть только команды, лига и дата матча. Нет информации о форме, составе, травмах, статистике или личных встречах, поэтому обоснованный прогноз невозможен.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
+    {
+      "id": "hockey_430814",
+      "sport": "hockey",
+      "league": "KHL",
+      "country": "Россия",
+      "date": "2026-12-25T16:00:00+00:00",
+      "home": "Niznekamsk",
+      "away": "Bars Kazan",
+      "status": {
+        "long": "Not Started",
+        "short": "NS"
+      },
+      "prediction": {
+        "pick": "Недостаточно данных для ставки",
+        "reason": "В данных есть только команды, лига и дата матча. Нет информации о форме, составе, травмах, статистике или личных встречах, поэтому обоснованный прогноз невозможен.",
+        "confidence": "0"
+      },
+      "prediction_status": "done",
+      "source": "API-Hockey"
+    },
     {
       "id": "hockey_430808",
       "sport": "hockey",

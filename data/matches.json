@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "updated_at": "2026-12-25T13:45:54.345694+00:00",
+  "updated_at": "2026-12-25T22:55:00.615827+00:00",
   "matches": [
     {
       "id": "hockey_430812",
@@ -11,8 +11,8 @@
       "home": "Khabarovsk",
       "away": "Vladivostok",
       "status": {
-        "long": "Finished",
-        "short": "FT"
+        "long": "Not Started",
+        "short": "NS"
       },
       "prediction": {
         "pick": "Недостаточно данных для ставки",
